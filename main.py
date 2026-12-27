@@ -24,6 +24,10 @@ Candidate names considered, each from a different angle:
 
 The chosen line is one breath, names the backup reindeer plainly,
 and stays under the 160-character gate with every word working.
+
+Pre-submit recheck: the compliment mechanism still reads clearly
+on a second pass and Doug remains the joke, so the line itself
+stays unchanged; only this note is new.
 """
 
 import os
